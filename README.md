@@ -48,9 +48,9 @@ Para utilizar este projeto, siga os passos abaixo:
 | :--- | :--- |
 | **sonyz4p** | **Skylers Community** |
 
-## 📞 Contato
+## 💜 Acompanhe Pelo Canal
 
-Dúvidas ou sugestões? Entre em contato com o criador:
+Acesse o Botão a Baixo: 
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbC2kzp11ulMvm1LZn3G)
 
