@@ -46,16 +46,16 @@ Para utilizar este projeto, siga os passos abaixo:
 
 | Desenvolvedor | Créditos |
 | :--- | :--- |
-| **sony404** | **Zcommunity** |
+| **sonyz4p** | **Skylers Community** |
 
 ## 📞 Contato
 
 Dúvidas ou sugestões? Entre em contato com o criador:
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5583989054800)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbC2kzp11ulMvm1LZn3G)
 
 ---
 
 <p align="center">
-  Desenvolvido com ❤️ por sony404
+  Desenvolvido com ❤️ por sonyz4p
 </p>
